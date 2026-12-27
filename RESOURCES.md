@@ -1,37 +1,38 @@
-# 课程资料与实验入口
+# 课程、电子讲义与实验
 
-[返回任务和笔记总表](README.md)
+[返回主题与笔记总表](README.md)
 
-## 理论用这两本
+机器学习主线用李沐的《实用机器学习》中文版。按视频进度挑对应的实验，读到公式或实现细节时打开旁边的材料。 [B 站原作者合集入口](https://www.bilibili.com/video/BV13U4y1N7Uo/) · [CS329P 作业页](https://c.d2l.ai/stanford-cs329p/assignments.html)
 
-- **西瓜书。** 周志华《机器学习》，清华大学出版社，ISBN `9787302423287`。纸书或电子版都按同一章号读。如果学校图书馆还可登录，可用 ISBN 查电子借阅或纸本。 [文泉电子书](https://wqbook.wqxuetang.com/book/3217762) · [馆藏查询入口](https://hotbook.nbt.edu.cn/nbt/?id=15305&what=detail)
-- **南瓜书。** Datawhale 的公式详解。看到值得弄懂的公式时，先把符号和形状标出来，自己推到卡住的地方，再按《西瓜书》的编号查。 [南瓜书在线版](https://datawhalechina.github.io/pumpkin-book/) · [开源 PDF](https://github.com/datawhalechina/pumpkin-book/releases/download/v2.0.0/pumpkin_book.pdf)
+## 李沐主线与房价实验
 
-## 按书走的阅读顺序
+| 学习主题 | 中文课程 | 中文电子讲义 | 动手练习 |
+| --- | --- | --- | --- |
+| 数据质量、清理和特征 | [2.1 探索性分析](https://www.bilibili.com/video/BV1Xh411p7M9/) · [2.2 数据清理](https://www.bilibili.com/video/BV1kQ4y1Q7mx/) · [2.4 特征工程](https://www.bilibili.com/video/BV1t44y1x7Hw/) | [D2L 房价案例的数据与预处理](https://zh.d2l.ai/chapter_multilayer-perceptrons/kaggle-house-price.html) | [检查房价数据并划分数据集](days/day-08.md) |
+| 决策树与集成 | [3.2 决策树](https://www.bilibili.com/video/BV17u411f7dt/) · [5.3 Boosting](https://www.bilibili.com/video/BV1aM4y1P7z9/) | [南瓜书·决策树](https://datawhalechina.github.io/pumpkin-book/chapter4/chapter4.html) · [集成学习](https://datawhalechina.github.io/pumpkin-book/chapter8/chapter8.html) | [手写 Gini 分裂，对照集成模型](days/day-04.md) |
+| 线性回归与 SGD | [3.3 线性模型](https://www.bilibili.com/video/BV1eh411b7ZW/) · [3.4 随机梯度下降](https://www.bilibili.com/video/BV1234y1m75j/) | [D2L·线性回归从零实现](https://zh-v2.d2l.ai/chapter_linear-networks/linear-regression-scratch.html) · [南瓜书·最小二乘](https://datawhalechina.github.io/pumpkin-book/chapter3/chapter3.html) | [手写梯度，拿 PyTorch 核对](days/day-01.md) |
+| 交叉熵与二分类逻辑回归 | [3.3 线性模型的 Softmax 部分](https://www.bilibili.com/video/BV1eh411b7ZW/) · [Datawhale 对数几率回归](https://www.bilibili.com/video/BV1Mh411e7VU?p=5) | [南瓜书·对数几率回归](https://datawhalechina.github.io/pumpkin-book/chapter3/chapter3.html) · [D2L·Softmax 的 PyTorch 实现](https://zh-v2.d2l.ai/chapter_linear-networks/softmax-regression-scratch.html) | [实现 sigmoid、二分类交叉熵及梯度](days/day-02.md) |
+| 多层感知机与反向传播 | [3.5 多层感知机](https://www.bilibili.com/video/BV1ST4y1R7uC/) · [D2L 自动求导](https://www.bilibili.com/video/BV1KA411N7Px/) | [D2L·前向传播、反向传播和计算图](https://zh-v2.d2l.ai/chapter_multilayer-perceptrons/backprop.html) · [南瓜书·误差逆传播](https://datawhalechina.github.io/pumpkin-book/chapter5/chapter5.html) | [对照手写梯度、有限差分与 autograd](days/day-07.md) |
+| 过拟合、交叉验证与正则化 | [4.2 过拟合和欠拟合](https://www.bilibili.com/video/BV1ah411t7Pp) · [4.3 模型验证](https://www.bilibili.com/video/BV1Dh411x7hZ/) | [南瓜书·模型评估](https://datawhalechina.github.io/pumpkin-book/chapter2/chapter2.html) · [D2L·权重衰减](https://zh-v2.d2l.ai/chapter_multilayer-perceptrons/weight-decay.html) | [手写 K 折索引，对照 Ridge](days/day-03.md) |
+| 基线、指标与误差分析 | [4.1 模型评估](https://www.bilibili.com/video/BV1tQ4y1S7Ty/) · [4.3 模型验证](https://www.bilibili.com/video/BV1Dh411x7hZ/) | [D2L 房价案例的验证与基线](https://zh.d2l.ai/chapter_multilayer-perceptrons/kaggle-house-price.html) | [沿用房价切分，比较中位数基线和 Ridge](days/day-09.md) |
 
-按实际章节记进度。状态好就接着读，想深究时选一道公式手推，再做一张对应的练习卡。实验做完以后可以查[西瓜书代码实战](https://github.com/datawhalechina/machine-learning-toy-code)对照实现。
+**电子版下载。** [《动手学深度学习》中文版 v2 PDF](https://zh-v2.d2l.ai/d2l-zh.pdf) 对应上面的 v2 网页章节。 [南瓜书开源 PDF](https://github.com/datawhalechina/pumpkin-book/releases/download/v2.0.0/pumpkin_book.pdf) 适合按章或公式编号查。
 
-| 《西瓜书》章节 | 第一遍读到什么程度 | 手推与手敲入口 |
-| --- | --- | --- |
-| 1–2 绪论、模型评估 | 熟悉的概念快速扫过。能说明训练、验证、测试的作用。 | [交叉验证](days/day-03.md) |
-| 3 线性模型 | 精读 §3.2 与 §3.3。对照最小二乘和对数几率的目标，挑一条梯度推到能写出来。 | [南瓜书第 3 章](https://datawhalechina.github.io/pumpkin-book/chapter3/chapter3.html) · [线性回归](days/day-01.md) · [逻辑回归](days/day-02.md) |
-| 4 决策树 | 读 §4.2，任选一个很小的例子比较两种切分。 | [决策树分裂](days/day-04.md) |
-| 5 神经网络 | 精读 §5.3，沿计算图把损失的梯度传回各参数。 | [南瓜书第 5 章](https://datawhalechina.github.io/pumpkin-book/chapter5/chapter5.html) · [反向传播](days/day-07.md) |
-| 6 支持向量机 | 先看 §6.1 和 §6.4，能说清间隔与惩罚项。 | [间隔与 hinge loss](days/day-05.md) |
-| 7–8 贝叶斯分类器、集成学习 | 粗读朴素贝叶斯、Bagging、Boosting 分别怎样产生预测。 | 记一个自己以前用过的模型，回看它实际依赖的假设。 |
-| 9–10 聚类、降维 | 读 §9.3.1 的 K-means 与 §10.3 的 PCA，先手算一次分配、更新或投影。 | [K-means 与 PCA](days/day-06.md) |
-| 11–16 进阶主题 | 浏览各章开头或自己感兴趣的小节，记下解决的问题。 | 选一个以后会用到的主题记上章节号。 |
+**工程数据。** 房价实操用《动手学深度学习》的 Ames 表，按数据检查和建模两部分完成。 [练习 Notebook](practice/ames-housing.ipynb) · [Ames CSV](https://d2l-data.s3-accelerate.amazonaws.com/kaggle_house_pred_train.csv)。CS329P 的 Assignment 1 使用自己的房价数据，官方页面提供其 Notebook 和数据链接。 [原课作业](https://c.d2l.ai/stanford-cs329p/assignments.html#assignment-1)
 
-## 工程看李沐中文版
+## 经典算法补充
 
-先看数据，再看模型怎么验。从下面两组挑视频，每组对应同一个房价练习的一个部分。
+遇到复试或手撕需要时，按缺的主题点开。讲解用中文，先做小输入的手算，再写代码。
 
-| 做什么 | 看什么 | 动手 |
-| --- | --- | --- |
-| 数据检查、清洗、特征 | [2.1 探索性数据分析](https://www.bilibili.com/video/BV1Xh411p7M9/) · [2.2 数据清理](https://www.bilibili.com/video/BV1kQ4y1Q7mx/) · [2.4 特征工程](https://www.bilibili.com/video/BV1t44y1x7Hw/) | [检查 Ames 房价表并做切分](days/day-08.md) |
-| 基线、模型评估与验证 | [4.1 模型评估](https://www.bilibili.com/video/BV1tQ4y1S7Ty/) · [4.3 模型验证](https://www.bilibili.com/video/BV1Dh411x7hZ/) | [训练中位数基线与 Ridge，评估误差](days/day-09.md) |
+| 补哪个主题 | 中文课程 | 中文电子讲义 | 动手练习 |
+| --- | --- | --- | --- |
+| SVM、软间隔与核 | [Datawhale 支持向量机](https://www.bilibili.com/video/BV1Mh411e7VU?p=9) · [软间隔](https://www.bilibili.com/video/BV1Mh411e7VU?p=10) | [南瓜书第 6 章](https://datawhalechina.github.io/pumpkin-book/chapter6/chapter6.html) | [手写 hinge loss，比较线性核与 RBF](days/day-05.md) |
+| 朴素贝叶斯 | [Datawhale 贝叶斯分类器](https://www.bilibili.com/video/BV1Mh411e7VU?p=11) | [南瓜书第 7 章](https://datawhalechina.github.io/pumpkin-book/chapter7/chapter7.html) | [手写带拉普拉斯平滑的分类器](practice/naive-bayes.md) |
+| K-means 与 PCA | [Datawhale 聚类](https://www.bilibili.com/video/BV1Mh411e7VU?p=14) · [降维](https://www.bilibili.com/video/BV1Mh411e7VU?p=15) | [南瓜书·聚类](https://datawhalechina.github.io/pumpkin-book/chapter9/chapter9.html) · [降维与度量学习](https://datawhalechina.github.io/pumpkin-book/chapter10/chapter10.html) | [手写 K-means 更新和 PCA 投影](days/day-06.md) |
 
-房价练习采用《动手学深度学习》里的 Ames 数据，可在 VS Code 用已有的 **Course Python 3.12 (CPU)** 完成。CS329P 原课的 Assignment 1 在另一个房价任务上练习数据收集、清理和建模。 [Ames CSV](https://d2l-data.s3-accelerate.amazonaws.com/kaggle_house_pred_train.csv) · [中文实验说明](https://zh.d2l.ai/chapter_multilayer-perceptrons/kaggle-house-price.html) · [CS329P 原作业 Notebook 与数据](https://c.d2l.ai/stanford-cs329p/assignments.html#assignment-1)
+## 在 VS Code 动手
+
+打开 [PyTorch 基础 Notebook](practice/pytorch-basics.ipynb) 后选 **Course Python 3.12 (CPU)**。三个基础实验使用 PyTorch 张量，先写自己的公式，再用 autograd 或损失函数对照。房价工程用 pandas 和 scikit-learn。D2L 的在线示范如有后端选项，切到 PyTorch。部分原版 Notebook 使用 D2L 自带辅助包，可使用网页的在线运行入口；仓库里的两个实验 Notebook 用现有依赖即可打开练习。
 
 ## 华盛顿大学传统计算机视觉
 

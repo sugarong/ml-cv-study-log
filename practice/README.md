@@ -1,7 +1,9 @@
-# 本人练习代码
+# 实验 Notebook 和练习代码
 
-[返回排期](../README.md)
+[返回主题总表](../README.md) · [课程与讲义](../RESOURCES.md)
 
-每天可以在这里新建一个文件夹，例如 `day-01/`。只记录自己写的函数、小测试或必要的结果。完整原始作业包、数据集、训练权重和 Python 环境放在本地课程工作区。
+- [PyTorch 基础](pytorch-basics.ipynb)有线性回归、二分类、反向传播三个可以单独做的练习。
+- [Ames 房价工程](ames-housing.ipynb)串起数据切分、检查、中位数基线、Ridge 和误差分析。 [练习 CSV](https://d2l-data.s3-accelerate.amazonaws.com/kaggle_house_pred_train.csv)
+- [朴素贝叶斯](naive-bayes.md)练习从词频、先验与条件概率写出分类器。
 
-把要留痕的实现链接到相应的 `notes/day-XX.md`。如果只想留下复盘，直接修改笔记页即可。
+在 VS Code 选 **Course Python 3.12 (CPU)**。可以在这里创建以主题命名的子目录，将自己的实现链接到首页对应的笔记页。课程数据与外部作业包放在本地课程工作区。
