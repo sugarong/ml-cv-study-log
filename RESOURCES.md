@@ -1,42 +1,37 @@
 # 课程资料与实验入口
 
-[返回 17 天排期](README.md)
+[返回任务和笔记总表](README.md)
 
-每天先读任务页指定的材料，接着合上资料推导、写实现和测试。`days/` 是每日任务清单，`notes/` 记录自己的理解与实验。录像供选看。B 站字幕以各集播放器为准。
+## 理论用这两本
 
-## 机器学习阅读材料
+- **西瓜书。** 周志华《机器学习》，清华大学出版社，ISBN `9787302423287`。纸书或电子版都按同一章号读。如果学校图书馆还可登录，可用 ISBN 查电子借阅或纸本。 [文泉电子书](https://wqbook.wqxuetang.com/book/3217762) · [馆藏查询入口](https://hotbook.nbt.edu.cn/nbt/?id=15305&what=detail)
+- **南瓜书。** Datawhale 的公式详解。看到值得弄懂的公式时，先把符号和形状标出来，自己推到卡住的地方，再按《西瓜书》的编号查。 [南瓜书在线版](https://datawhalechina.github.io/pumpkin-book/) · [开源 PDF](https://github.com/datawhalechina/pumpkin-book/releases/download/v2.0.0/pumpkin_book.pdf)
 
-| 想解决什么 | 从哪里读 |
-| --- | --- |
-| 按复试教材定位基础概念 | 周志华《机器学习》及南京大学叶翰嘉老师 2026 年《机器学习导论》公开课件。南大课表标出了所对应的《西瓜书》章节。 [南大课表与中文 PDF](https://www.lamda.nju.edu.cn/yehj/ml2026/) · [作者介绍、目录和勘误](https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/MLbook2016.htm) · [出版社电子书入口](https://www.tup.com.cn/booksCenter/book_06402703.html) |
-| 阅读带例子和完整推导的英文正文 | Stanford CS229 的讲义按章节自读。第一天从 §1.1 的线性回归开始，第二天看 §2.1 的逻辑回归。 [讲义 PDF](https://cs229.stanford.edu/main_notes.pdf) · [课程主页](https://cs229.stanford.edu/) |
-| 卡在西瓜书某一条公式 | Datawhale 南瓜书按对应章节与公式编号补解析和推导。先在纸上推到卡住的那一步，再按编号查。 [在线版](https://datawhalechina.github.io/pumpkin-book/) · [开源 PDF](https://github.com/datawhalechina/pumpkin-book/releases/download/v2.0.0/pumpkin_book.pdf) |
-| 实现和对照代码 | 先按每日实验自己写，再打开 ISLP 的 Notebook。Datawhale《西瓜书代码实战》另有 NumPy 与 scikit-learn 实现，可以按算法查。 [ISLP Labs](https://github.com/intro-stat-learning/ISLP_labs) · [西瓜书代码实战](https://github.com/datawhalechina/machine-learning-toy-code) |
+## 按书走的阅读顺序
 
-周志华在作者页提供前言、目录和勘误，并注明原书 PPT 供授课教师申请。南大的公开 PDF 是可随书使用的课程课件。南瓜书和代码实战由 Datawhale 分别发布。
+按实际章节记进度。状态好就接着读，想深究时选一道公式手推，再做一张对应的练习卡。实验做完以后可以查[西瓜书代码实战](https://github.com/datawhalechina/machine-learning-toy-code)对照实现。
 
-## Statistical Learning with Python
+| 《西瓜书》章节 | 第一遍读到什么程度 | 手推与手敲入口 |
+| --- | --- | --- |
+| 1–2 绪论、模型评估 | 熟悉的概念快速扫过。能说明训练、验证、测试的作用。 | [交叉验证](days/day-03.md) |
+| 3 线性模型 | 精读 §3.2 与 §3.3。对照最小二乘和对数几率的目标，挑一条梯度推到能写出来。 | [南瓜书第 3 章](https://datawhalechina.github.io/pumpkin-book/chapter3/chapter3.html) · [线性回归](days/day-01.md) · [逻辑回归](days/day-02.md) |
+| 4 决策树 | 读 §4.2，任选一个很小的例子比较两种切分。 | [决策树分裂](days/day-04.md) |
+| 5 神经网络 | 精读 §5.3，沿计算图把损失的梯度传回各参数。 | [南瓜书第 5 章](https://datawhalechina.github.io/pumpkin-book/chapter5/chapter5.html) · [反向传播](days/day-07.md) |
+| 6 支持向量机 | 先看 §6.1 和 §6.4，能说清间隔与惩罚项。 | [间隔与 hinge loss](days/day-05.md) |
+| 7–8 贝叶斯分类器、集成学习 | 粗读朴素贝叶斯、Bagging、Boosting 分别怎样产生预测。 | 记一个自己以前用过的模型，回看它实际依赖的假设。 |
+| 9–10 聚类、降维 | 读 §9.3.1 的 K-means 与 §10.3 的 PCA，先手算一次分配、更新或投影。 | [K-means 与 PCA](days/day-06.md) |
+| 11–16 进阶主题 | 浏览各章开头或自己感兴趣的小节，记下解决的问题。 | 选一个以后会用到的主题记上章节号。 |
 
-| 用途 | 资料 |
-| --- | --- |
-| 教材和课件 | [作者主页免费下载 Python 教材](https://www.statlearning.com/) · [按章课件和数据](https://www.statlearning.com/resources-python) |
-| 官方实验 | [ISLP Labs](https://github.com/intro-stat-learning/ISLP_labs) · 本地 `courses/islp/` 有第 2–13 章的 Lab。 |
-| 选看录像 | [B 站 ISLP Python 版合集](https://www.bilibili.com/list/ml2870685595?bvid=BV1u4421A7ZU&oid=1750146816)，标题里的 `Py` 表示 Python Lab 演示。 [官方英文课程](https://www.statlearning.com/online-courses) |
+## 工程看李沐中文版
 
-在 VS Code 打开 `.ipynb`，右上角选 **Course Python 3.12 (CPU)**，或选择 `courses/.venv/Scripts/python.exe`。用 Shift+Enter 运行选中的单元。先读 Markdown 里对输入、输出的说明，按每日任务手写核心，再跑示范单元做对照。表格数据和经典算法用本地 CPU。第 10 章训练神经网络时可单独上云。
+先看数据，再看模型怎么验。从下面两组挑视频，每组对应同一个房价练习的一个部分。
 
-## Stanford CS329P 实用机器学习
+| 做什么 | 看什么 | 动手 |
+| --- | --- | --- |
+| 数据检查、清洗、特征 | [2.1 探索性数据分析](https://www.bilibili.com/video/BV1Xh411p7M9/) · [2.2 数据清理](https://www.bilibili.com/video/BV1kQ4y1Q7mx/) · [2.4 特征工程](https://www.bilibili.com/video/BV1t44y1x7Hw/) | [检查 Ames 房价表并做切分](days/day-08.md) |
+| 基线、模型评估与验证 | [4.1 模型评估](https://www.bilibili.com/video/BV1tQ4y1S7Ty/) · [4.3 模型验证](https://www.bilibili.com/video/BV1Dh411x7hZ/) | [训练中位数基线与 Ridge，评估误差](days/day-09.md) |
 
-2021 年秋季课用来练表格建模的工程流程。第 8 天处理数据和特征，第 9 天做基线、切分验证和误差分析。两天合用一份《动手学深度学习》Ames 房价表，使用本地 VS Code 和现有 Python CPU 环境。课程原作业也提供 Notebook 与数据，可作延伸。
-
-| 用途 | 阅读与资料 |
-| --- | --- |
-| 工作流程与数据 | [CS329P 课表](https://c.d2l.ai/stanford-cs329p/) · [工作流程 PDF](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_1_2.pdf) · [清洗 PDF](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_3_1.pdf) · [数据转换 PDF](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_3_2.pdf) · [EDA 网页 Notebook](https://c.d2l.ai/stanford-cs329p/_static/notebooks/cs329p_notebook_eda.slides.html) |
-| 模型、评估与验证 | [评估 PDF](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_6_1.pdf) · [验证 PDF](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_6_3.pdf) · [scikit-learn 流水线示例](https://scikit-learn.org/stable/auto_examples/compose/plot_column_transformer_mixed_types.html) |
-| 工程练习数据 | [Ames 房价训练 CSV](https://d2l-data.s3-accelerate.amazonaws.com/kaggle_house_pred_train.csv) · [中文数据与预处理说明](https://zh.d2l.ai/chapter_multilayer-perceptrons/kaggle-house-price.html) · [CS329P 原作业页](https://c.d2l.ai/stanford-cs329p/assignments.html) |
-| 按需选看中文录像 | [李沐 · 特征工程](https://www.bilibili.com/video/BV1t44y1x7Hw/) · [李沐 · 模型验证](https://www.bilibili.com/video/BV1Dh411x7hZ/) |
-
-在本地已有的 `Course Python 3.12 (CPU)` 内启用 pandas 和 scikit-learn。练习用固定切分比较中位数基线和 Ridge，MAE 以美元计。完成一次可复现的验证和误差复盘即可进入计算机视觉阶段。
+房价练习采用《动手学深度学习》里的 Ames 数据，可在 VS Code 用已有的 **Course Python 3.12 (CPU)** 完成。CS329P 原课的 Assignment 1 在另一个房价任务上练习数据收集、清理和建模。 [Ames CSV](https://d2l-data.s3-accelerate.amazonaws.com/kaggle_house_pred_train.csv) · [中文实验说明](https://zh.d2l.ai/chapter_multilayer-perceptrons/kaggle-house-price.html) · [CS329P 原作业 Notebook 与数据](https://c.d2l.ai/stanford-cs329p/assignments.html#assignment-1)
 
 ## 华盛顿大学传统计算机视觉
 
