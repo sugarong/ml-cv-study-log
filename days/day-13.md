@@ -6,8 +6,8 @@
 
 ## 今天的打卡清单
 
-- [ ] **看课｜60 分钟**　2025 第 8 讲《Attention and Transformers》先看 Q、K、V 和缩放点积，只看当天能写出来的部分。 [B 站中英字幕入口](https://www.bilibili.com/video/BV1FqazzVE6w/)。
-- [ ] **推导｜30 分钟**　关掉视频，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
+- [ ] **精读｜60 分钟**　读 [CS231n 2026 第 8 讲 PDF](https://cs231n.stanford.edu/slides/2026/lecture_8.pdf)的 Q、K、V 和缩放点积。把 2 个 query 与 3 个 key 的分数矩阵画出来，标出 softmax 所在的轴。需要图解时读[课程推荐阅读](https://lilianweng.github.io/posts/2018-06-24-attention/)。
+- [ ] **推导｜30 分钟**　合上资料，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
 - [ ] **手敲｜135 分钟**　用 NumPy 写单头缩放点积注意力。先写分数矩阵，再在 key 维做稳定 softmax，最后与 V 相乘。
 - [ ] **验收｜30 分钟**　自己造 2 个查询、3 个键，记录每一步 shape。确认每个 query 的权重之和为 1。把所有 key 设成相同，核对输出是不是 value 的均值。
 - [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-13.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **query, key, value, attention weights, masking**。

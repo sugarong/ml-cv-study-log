@@ -6,8 +6,8 @@
 
 ## 今天的打卡清单
 
-- [ ] **看课｜60 分钟**　第 3 讲《Image Coordinates, Resizing》先看坐标、通道、像素访问。需要颜色表示时补第 2 讲相关片段。 [B 站中英字幕入口](https://www.bilibili.com/video/BV15J411A7R7/)。
-- [ ] **推导｜30 分钟**　关掉视频，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
+- [ ] **精读｜60 分钟**　打开[华盛顿大学课件](https://pjreddie.com/courses/computer-vision/)第 3 讲 Image Coordinates, Resizing，读坐标、通道与像素访问。对照 [HW0 说明](https://github.com/pjreddie/vision-hw0)，在纸上标一张 2×2 图的坐标与通道。
+- [ ] **推导｜30 分钟**　合上资料，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
 - [ ] **手敲｜135 分钟**　在 HW0 的 get_pixel 和 set_pixel 里实现像素读写。按原题区分读越界与写越界。随后关掉 Day 02 源码，复写逻辑回归的预测和更新。
 - [ ] **验收｜30 分钟**　在纸上标出一张 2×2、多通道的图像。检查每个角和一处越界坐标对应的行为，分别写下 expected 和 actual。
 - [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-07.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **pixel coordinate, channel, boundary, index**。

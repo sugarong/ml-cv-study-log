@@ -6,8 +6,8 @@
 
 ## 今天的打卡清单
 
-- [ ] **看课｜60 分钟**　第 5–7 讲选看 Edges and Features、Harris and Matching、RANSAC。根据当天选择的任务优先看对应部分。 [B 站中英字幕入口](https://www.bilibili.com/video/BV15J411A7R7/)。
-- [ ] **推导｜30 分钟**　关掉视频，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
+- [ ] **精读｜60 分钟**　先读 [HW2 全景作业](https://github.com/pjreddie/vision-hw2)的流程，再查[华盛顿大学第 6–7 讲课件](https://pjreddie.com/courses/computer-vision/)里匹配和 RANSAC 的图例。选一个错误匹配，标出怎样判定内点。
+- [ ] **推导｜30 分钟**　合上资料，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
 - [ ] **手敲｜135 分钟**　先画 Harris → 描述子 → 匹配 → RANSAC → 单应矩阵 → 拼接。只选一个核心函数动手，写描述子最近匹配，或写候选变换的内点计数。
 - [ ] **验收｜30 分钟**　若写匹配，用三组特征向量构造一个有歧义的候选。若写内点计数，用已知平移加离群点，核对重投影误差和阈值前后的内点数。
 - [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-10.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **keypoint, descriptor, homography, inlier, reprojection error**。

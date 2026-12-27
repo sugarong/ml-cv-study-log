@@ -6,8 +6,8 @@
 
 ## 今天的打卡清单
 
-- [ ] **看课｜60 分钟**　2025 第 4 讲《Neural Networks and Backpropagation》重点看计算图和链式法则。第 5 讲看卷积输入输出形状作补充。 [B 站中英字幕入口](https://www.bilibili.com/video/BV1FqazzVE6w/)。
-- [ ] **推导｜30 分钟**　关掉视频，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
+- [ ] **精读｜60 分钟**　读 [CS231n 网页讲义 Backpropagation](https://cs231n.github.io/optimization-2/)的计算图和链式法则，跟着一个多步算式手算梯度。卷积的输入输出形状可查[课程网页笔记](https://cs231n.github.io/convolutional-networks/)。
+- [ ] **推导｜30 分钟**　合上资料，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
 - [ ] **手敲｜135 分钟**　手写 affine 与 ReLU 的前向和反向。先标出 X、W、b、dout 的形状，用固定的上游梯度写出对输入、权重和偏置的梯度。
 - [ ] **验收｜30 分钟**　对一个小张量的单个权重元素做中心差分。选择远离 ReLU 不可导点的输入，记录解析梯度和数值梯度。
 - [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-12.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **forward pass, upstream gradient, chain rule, finite difference**。

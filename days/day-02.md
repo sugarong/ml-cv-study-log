@@ -6,8 +6,8 @@
 
 ## 今天的打卡清单
 
-- [ ] **看课｜60 分钟**　第 4 章《Classification》定位 Logistic Regression，看片段里的概率、对数几率和决策边界。Lab 演示只先看 Logistic Regression。 [B 站中英字幕入口](https://www.bilibili.com/list/ml2870685595?bvid=BV1u4421A7ZU&oid=1750146816)。
-- [ ] **推导｜30 分钟**　关掉视频，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
+- [ ] **精读｜60 分钟**　读 [CS229 讲义 §2.1](https://cs229.stanford.edu/main_notes.pdf#page=22)的概率模型与对数似然，或用[南大第 3 讲](https://www.lamda.nju.edu.cn/yehj/ml2026/slides/03-linear-models.pdf)对照《西瓜书》§3.3。先用一个极端 logit 预判概率和损失，再看教材怎样解释。
+- [ ] **推导｜30 分钟**　合上资料，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
 - [ ] **手敲｜135 分钟**　用 NumPy 写 sigmoid、二分类交叉熵和梯度更新。把输出概率转成标签的阈值单独传入函数。
 - [ ] **验收｜30 分钟**　在一份固定二分类数据上比较初始与最终损失。用两个极大和极小的 logit 检查是否出现 NaN。需要对照 scikit-learn 时，先对齐截距和正则化。
 - [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-02.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **log-odds, decision boundary, binary cross-entropy**。

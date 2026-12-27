@@ -2,22 +2,32 @@
 
 [返回两周排期](README.md)
 
-以下资源包含课程讲义、教材章节、实验和编程作业。课程本身有讲义或 Notebook 里的讲解，`days/` 是每日任务清单，`notes/` 记录当天的理解与实验。B 站字幕按投稿说明和分集信息选取，各集可切换的字幕以播放器为准。
+每天先读任务页指定的材料，接着合上资料推导、写实现和测试。`days/` 是每日任务清单，`notes/` 记录自己的理解与实验。录像供选看。B 站字幕以各集播放器为准。
+
+## 机器学习阅读材料
+
+| 想解决什么 | 从哪里读 |
+| --- | --- |
+| 按复试教材定位基础概念 | 周志华《机器学习》及南京大学叶翰嘉老师 2026 年《机器学习导论》公开课件。南大课表标出了所对应的《西瓜书》章节。 [南大课表与中文 PDF](https://www.lamda.nju.edu.cn/yehj/ml2026/) · [作者介绍、目录和勘误](https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/MLbook2016.htm) · [出版社电子书入口](https://www.tup.com.cn/booksCenter/book_06402703.html) |
+| 阅读带例子和完整推导的英文正文 | Stanford CS229 的讲义按章节自读。第一天从 §1.1 的线性回归开始，第二天看 §2.1 的逻辑回归。 [讲义 PDF](https://cs229.stanford.edu/main_notes.pdf) · [课程主页](https://cs229.stanford.edu/) |
+| 卡在西瓜书某一条公式 | Datawhale 南瓜书按对应章节与公式编号补解析和推导。先在纸上推到卡住的那一步，再按编号查。 [在线版](https://datawhalechina.github.io/pumpkin-book/) · [开源 PDF](https://github.com/datawhalechina/pumpkin-book/releases/download/v2.0.0/pumpkin_book.pdf) |
+| 实现和对照代码 | 先按每日实验自己写，再打开 ISLP 的 Notebook。Datawhale《西瓜书代码实战》另有 NumPy 与 scikit-learn 实现，可以按算法查。 [ISLP Labs](https://github.com/intro-stat-learning/ISLP_labs) · [西瓜书代码实战](https://github.com/datawhalechina/machine-learning-toy-code) |
+
+周志华在作者页提供前言、目录和勘误，并注明原书 PPT 供授课教师申请。南大的公开 PDF 是可随书使用的课程课件。南瓜书和代码实战由 Datawhale 分别发布。
 
 ## Statistical Learning with Python
 
 | 用途 | 资料 |
 | --- | --- |
-| 英文原声与中英字幕 | [B 站 ISLP Python 版合集](https://www.bilibili.com/list/ml2870685595?bvid=BV1u4421A7ZU&oid=1750146816)，标题里的 `Py` 表示 Python Lab 演示。 |
-| 教材与笔记来源 | [作者主页与 Python 教材](https://www.statlearning.com/) · [讲义和数据](https://www.statlearning.com/resources-python) · [官方课程与英文视频](https://www.statlearning.com/online-courses) |
+| 教材和课件 | [作者主页免费下载 Python 教材](https://www.statlearning.com/) · [按章课件和数据](https://www.statlearning.com/resources-python) |
 | 官方实验 | [ISLP Labs](https://github.com/intro-stat-learning/ISLP_labs) · 本地 `courses/islp/` 有第 2–13 章的 Lab。 |
-| 复试对照 | 周志华《机器学习》 · [Datawhale 南瓜书](https://github.com/datawhalechina/pumpkin-book) · [西瓜书代码实战](https://github.com/datawhalechina/machine-learning-toy-code) |
+| 选看录像 | [B 站 ISLP Python 版合集](https://www.bilibili.com/list/ml2870685595?bvid=BV1u4421A7ZU&oid=1750146816)，标题里的 `Py` 表示 Python Lab 演示。 [官方英文课程](https://www.statlearning.com/online-courses) |
 
-在 VS Code 打开 `.ipynb`，右上角选 **Course Python 3.12 (CPU)**，或选择 `courses/.venv/Scripts/python.exe`。用 Shift+Enter 从上往下运行。Lab 的示范看过以后，再单独写自己的实现并做对照。表格数据和经典算法用本地 CPU。第 10 章训练神经网络时可单独上云。
+在 VS Code 打开 `.ipynb`，右上角选 **Course Python 3.12 (CPU)**，或选择 `courses/.venv/Scripts/python.exe`。用 Shift+Enter 运行选中的单元。先读 Markdown 里对输入、输出的说明，按每日任务手写核心，再跑示范单元做对照。表格数据和经典算法用本地 CPU。第 10 章训练神经网络时可单独上云。
 
 ## 华盛顿大学传统计算机视觉
 
-- [B 站英文原声，前七讲，可选中文或英文 CC](https://www.bilibili.com/video/BV15J411A7R7/) · [完整英文录像](https://www.youtube.com/playlist?list=PLjMXczUzEYcHvw5YYSU92WrY8IwhTuq7p) · [课程主页与讲义](https://pjreddie.com/courses/computer-vision/)
+- [课程主页与逐讲 Slides](https://pjreddie.com/courses/computer-vision/) · [选看 B 站前七讲，中文或英文 CC](https://www.bilibili.com/video/BV15J411A7R7/) · [完整英文录像](https://www.youtube.com/playlist?list=PLjMXczUzEYcHvw5YYSU92WrY8IwhTuq7p)
 - [HW0 像素和颜色](https://github.com/pjreddie/vision-hw0) · [HW1 缩放与滤波](https://github.com/pjreddie/vision-hw1) · [HW2 全景拼接](https://github.com/pjreddie/vision-hw2)
 - [HW3 光流](https://github.com/pjreddie/vision-hw3) · [HW4 C 神经网络](https://github.com/pjreddie/vision-hw4) · [HW5 PyTorch 分类](https://github.com/ehsanik/vision-hw5)
 

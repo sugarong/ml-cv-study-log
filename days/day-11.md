@@ -6,8 +6,8 @@
 
 ## 今天的打卡清单
 
-- [ ] **看课｜60 分钟**　2025 第 2 讲《Image Classification with Linear Classifiers》，先看 kNN、距离和向量化。一段视频足够。 [B 站中英字幕入口](https://www.bilibili.com/video/BV1FqazzVE6w/)。
-- [ ] **推导｜30 分钟**　关掉视频，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
+- [ ] **精读｜60 分钟**　读 [CS231n 网页讲义 Image Classification](https://cs231n.github.io/classification/)的 kNN 部分，再读 2026 A1 的 kNN 题目说明。先用两个训练样本和一个查询手算距离。
+- [ ] **推导｜30 分钟**　合上资料，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
 - [ ] **手敲｜135 分钟**　写两个实现计算同一个距离矩阵。先用双循环，再展开平方项做 NumPy 向量化。记录 N_test×N_train 的输出形状。
 - [ ] **验收｜30 分钟**　用少量二维点核对距离。检查两版结果一致，并处理浮点误差导致的微小负数。可以直接用自造点。
 - [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-11.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **vectorization, broadcasting, distance matrix, majority vote**。

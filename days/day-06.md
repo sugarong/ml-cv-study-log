@@ -6,8 +6,8 @@
 
 ## 今天的打卡清单
 
-- [ ] **看课｜60 分钟**　第 12 章《Unsupervised Learning》先看 K-means 分配和更新，再看 PCA 的方差方向和投影。 [B 站中英字幕入口](https://www.bilibili.com/list/ml2870685595?bvid=BV1u4421A7ZU&oid=1750146816)。
-- [ ] **推导｜30 分钟**　关掉视频，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
+- [ ] **精读｜60 分钟**　读[南大第 10 讲](https://www.lamda.nju.edu.cn/yehj/ml2026/slides/10-clustering.pdf)的 k 均值，对照《西瓜书》§9.3.1，手算一次分配和更新。再读[第 11 讲 PCA](https://www.lamda.nju.edu.cn/yehj/ml2026/slides/11-pca.pdf)的投影直觉，对照 §10.3。也可按相同顺序读 [CS229 第 10 章](https://cs229.stanford.edu/main_notes.pdf#page=148)与[第 12 章](https://cs229.stanford.edu/main_notes.pdf#page=168)。
+- [ ] **推导｜30 分钟**　合上资料，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
 - [ ] **手敲｜135 分钟**　从给定初始中心开始，写最近中心分配、簇均值更新、收敛条件。明确空簇策略，例如保留该簇上一次中心。
 - [ ] **验收｜30 分钟**　用两簇二维点和固定初始中心核对簇标签与中心。记录每轮簇内平方和。PCA 部分用 Lab 做一次二维投影并用话解释。
 - [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-06.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **centroid, within-cluster sum of squares, principal component**。
