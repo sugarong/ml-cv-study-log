@@ -16,3 +16,10 @@ __pycache__/
 *.pth
 *.ckpt
 *.onnx
+/.vscode/
+*.code-workspace
+/讲义/
+/labs/ml/Ames-房价训练数据.csv
+/labs/ml/CS329P-HW1.ipynb
+/labs/uw-cse455/
+/labs/cs231n/
