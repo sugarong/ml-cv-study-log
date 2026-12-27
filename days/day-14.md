@@ -1,26 +1,31 @@
-# Day 14 · 模拟手撕与两周复盘
+# Day 14 · kNN 距离与向量化
 
-[← Day 13](day-13.md) · [排期首页](../README.md)
+[← Day 13](day-13.md) · [排期首页](../README.md) · [Day 15 →](day-15.md)
 
 计划日期 **2027-01-09**。实际日期 ____，学习时长 ____ 小时。
 
 ## 今天的打卡清单
 
-- [ ] **复读｜60 分钟**　从笔记里找两个卡点，重读对应讲义段落和作业说明。随后合上资料，从做过的题里各选一道机器学习和视觉题。
+- [ ] **精读｜60 分钟**　读 [CS231n 网页讲义 Image Classification](https://cs231n.github.io/classification/)的 kNN 部分，再读 2026 A1 的 kNN 题目说明。先用两个训练样本和一个查询手算距离。
 - [ ] **推导｜30 分钟**　合上资料，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
-- [ ] **手敲｜135 分钟**　两道题各限时 30 分钟。机器学习从逻辑回归、树分裂、K-means 抽一题。视觉从插值、卷积、注意力抽一题。先写签名、边界，再实现。
-- [ ] **验收｜30 分钟**　记录各题完成时间、第一处错误、一个正例和一个边界例。补做前 13 天最卡的一小节，写下三条自己愿意保留的结论。
-- [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-14.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **assumption, corner case, expected output, trade-off**。
+- [ ] **手敲｜135 分钟**　写两个实现计算同一个距离矩阵。先用双循环，再展开平方项做 NumPy 向量化。记录 N_test×N_train 的输出形状。
+- [ ] **验收｜30 分钟**　用少量二维点核对距离。检查两版结果一致，并处理浮点误差导致的微小负数。可以直接用自造点。
+- [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-14.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **vectorization, broadcasting, distance matrix, majority vote**。
 
 ## 实验材料
 
-[回到 14 天排期](../README.md) · [资料索引](../RESOURCES.md)
+[第 2 讲英文](https://www.youtube.com/watch?v=pdqofxJeBN8) · [2026 Assignment 1](https://cs231n.github.io/assignments2026/assignment1/)
 
-如需同步自己的练习，可以放到 `practice/day-14/mock-review.md`，并在[当天笔记](../notes/day-14.md)填上链接。请在自己的工作副本里动手。
+之前已布置的本地工作区中，以下路径从 `courses/` 起算。
+
+- `cs231n/assignment1/knn.ipynb`
+- `cs231n/assignment1/cs231n/classifiers/k_nearest_neighbor.py`
+
+如需同步自己的练习，可以放到 `practice/day-14/knn_distance.py`，并在[当天笔记](../notes/day-14.md)填上链接。请在自己的工作副本里动手。
 
 ## 收尾
 
 - [ ] 在[当天笔记](../notes/day-14.md)写复盘，可以和自己的代码一起提交。
 - [ ] 在首页更新当天状态。有遗漏的内容留给机动时间。
 
-**加练。** 任选一道题，用英文从输入讲到验证，录音 2–3 分钟或记一份提纲。
+**加练。** 若已准备好 CIFAR-10，再打开 features.ipynb 看 HOG 与原始像素的对照。

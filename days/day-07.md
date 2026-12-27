@@ -1,4 +1,4 @@
-# Day 07 · 像素坐标与第一轮复写
+# Day 07 · 梯度更新与反向传播
 
 [← Day 06](day-06.md) · [排期首页](../README.md) · [Day 08 →](day-08.md)
 
@@ -6,25 +6,15 @@
 
 ## 今天的打卡清单
 
-- [ ] **精读｜60 分钟**　打开[华盛顿大学课件](https://pjreddie.com/courses/computer-vision/)第 3 讲 Image Coordinates, Resizing，读坐标、通道与像素访问。对照 [HW0 说明](https://github.com/pjreddie/vision-hw0)，在纸上标一张 2×2 图的坐标与通道。
-- [ ] **推导｜30 分钟**　合上资料，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
-- [ ] **手敲｜135 分钟**　在 HW0 的 get_pixel 和 set_pixel 里实现像素读写。按原题区分读越界与写越界。随后关掉 Day 02 源码，复写逻辑回归的预测和更新。
-- [ ] **验收｜30 分钟**　在纸上标出一张 2×2、多通道的图像。检查每个角和一处越界坐标对应的行为，分别写下 expected 和 actual。
-- [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-07.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **pixel coordinate, channel, boundary, index**。
+- [ ] **精读｜60 分钟**　读 [CS229 §7.4](https://cs229.stanford.edu/main_notes.pdf#page=100)的计算图和偏导，重点读到 §7.4.2 的反传步骤。也可用 [CS231n 网页讲义](https://cs231n.github.io/optimization-2/)的复合表达式概念做对照。
+- [ ] **推导与准备｜30 分钟**　画出 `z = wx+b → h = tanh(z) → y_hat = vh → L = (y_hat-y)²/2` 的计算图，给每条边写局部导数，再把路径乘起来。区分反向传播算出的梯度与优化器用梯度更新参数。
+- [ ] **手敲｜135 分钟**　用 NumPy 写一个标量前向函数和手动反传，输出 `w`、`b`、`v` 的梯度。用一次小步长更新三组参数，记录更新前后损失。
+- [ ] **验收｜30 分钟**　用 `x=2, y=1, w=0.4, b=0.1, v=0.8` 开始。对三个参数各用中心差分核对，步长可用 `1e-5`。把数值梯度、手算梯度和误差放在同一张表。
+- [ ] **复盘｜15 分钟**　用一句话写清链式法则是怎样变成代码的，再闭卷口述一处容易漏乘的导数。
 
-## 实验材料
-
-[HW0 像素和颜色](https://github.com/pjreddie/vision-hw0) · [第 3 讲及资料](https://pjreddie.com/courses/computer-vision/#lecture-3-image-coordinates-resizing)
-
-之前已布置的本地工作区中，以下路径从 `courses/` 起算。
-
-- `uw-cse455/hw0/src/process_image.c`
-
-如需同步自己的练习，可以放到 `practice/day-07/pixel-check.md`，并在[当天笔记](../notes/day-07.md)填上链接。请在自己的工作副本里动手。
+可把自己的实现存到 `practice/day-07/scalar_backprop.py`。[当天笔记](../notes/day-07.md)里可以放实现链接和结果。
 
 ## 收尾
 
-- [ ] 在[当天笔记](../notes/day-07.md)写复盘，可以和自己的代码一起提交。
-- [ ] 在首页更新当天状态。有遗漏的内容留给机动时间。
-
-**加练。** 完成 HW0 里后续题需要的图像拷贝或颜色函数，再把自己的 process_image.c 带到 HW1。
+- [ ] 保存[当天笔记](../notes/day-07.md)。
+- [ ] 在[排期首页](../README.md)更新当天状态。

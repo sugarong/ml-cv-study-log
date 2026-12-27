@@ -1,4 +1,4 @@
-# Day 11 · kNN 距离与向量化
+# Day 11 · 最近邻与双线性插值
 
 [← Day 10](day-10.md) · [排期首页](../README.md) · [Day 12 →](day-12.md)
 
@@ -6,26 +6,25 @@
 
 ## 今天的打卡清单
 
-- [ ] **精读｜60 分钟**　读 [CS231n 网页讲义 Image Classification](https://cs231n.github.io/classification/)的 kNN 部分，再读 2026 A1 的 kNN 题目说明。先用两个训练样本和一个查询手算距离。
+- [ ] **精读｜60 分钟**　读[华盛顿大学第 3–4 讲课件](https://pjreddie.com/courses/computer-vision/)的坐标映射与缩放，随后看 [HW1](https://github.com/pjreddie/vision-hw1)的插值要求。选四个像素，先预测中心位置的值。
 - [ ] **推导｜30 分钟**　合上资料，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
-- [ ] **手敲｜135 分钟**　写两个实现计算同一个距离矩阵。先用双循环，再展开平方项做 NumPy 向量化。记录 N_test×N_train 的输出形状。
-- [ ] **验收｜30 分钟**　用少量二维点核对距离。检查两版结果一致，并处理浮点误差导致的微小负数。可以直接用自造点。
-- [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-11.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **vectorization, broadcasting, distance matrix, majority vote**。
+- [ ] **手敲｜135 分钟**　先写最近邻采样，再写一个双线性采样点。用同一套像素中心坐标约定，从输出位置映射回输入。
+- [ ] **验收｜30 分钟**　2×2 图像 A=[[0,10],[20,30]]。先验原有像素位置，然后手算中心点 (0.5,0.5) 的双线性插值 15。最后查右下边界。
+- [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-11.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **nearest neighbor, bilinear interpolation, pixel center**。
 
 ## 实验材料
 
-[第 2 讲英文](https://www.youtube.com/watch?v=pdqofxJeBN8) · [2026 Assignment 1](https://cs231n.github.io/assignments2026/assignment1/)
+[HW1 缩放与滤波](https://github.com/pjreddie/vision-hw1) · [第 4 讲英文](https://www.youtube.com/watch?v=5xdbJ7z4Nrc)
 
 之前已布置的本地工作区中，以下路径从 `courses/` 起算。
 
-- `cs231n/assignment1/knn.ipynb`
-- `cs231n/assignment1/cs231n/classifiers/k_nearest_neighbor.py`
+- `uw-cse455/hw1/src/resize_image.c`
 
-如需同步自己的练习，可以放到 `practice/day-11/knn_distance.py`，并在[当天笔记](../notes/day-11.md)填上链接。请在自己的工作副本里动手。
+如需同步自己的练习，可以放到 `practice/day-11/resize-check.md`，并在[当天笔记](../notes/day-11.md)填上链接。请在自己的工作副本里动手。
 
 ## 收尾
 
 - [ ] 在[当天笔记](../notes/day-11.md)写复盘，可以和自己的代码一起提交。
 - [ ] 在首页更新当天状态。有遗漏的内容留给机动时间。
 
-**加练。** 若已准备好 CIFAR-10，再打开 features.ipynb 看 HOG 与原始像素的对照。
+**加练。** 把两个采样函数接到完整图像缩放循环，并存同一局部的对照图。

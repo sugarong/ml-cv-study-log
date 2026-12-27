@@ -1,6 +1,6 @@
 # 课程资料与实验入口
 
-[返回两周排期](README.md)
+[返回 17 天排期](README.md)
 
 每天先读任务页指定的材料，接着合上资料推导、写实现和测试。`days/` 是每日任务清单，`notes/` 记录自己的理解与实验。录像供选看。B 站字幕以各集播放器为准。
 
@@ -24,6 +24,19 @@
 | 选看录像 | [B 站 ISLP Python 版合集](https://www.bilibili.com/list/ml2870685595?bvid=BV1u4421A7ZU&oid=1750146816)，标题里的 `Py` 表示 Python Lab 演示。 [官方英文课程](https://www.statlearning.com/online-courses) |
 
 在 VS Code 打开 `.ipynb`，右上角选 **Course Python 3.12 (CPU)**，或选择 `courses/.venv/Scripts/python.exe`。用 Shift+Enter 运行选中的单元。先读 Markdown 里对输入、输出的说明，按每日任务手写核心，再跑示范单元做对照。表格数据和经典算法用本地 CPU。第 10 章训练神经网络时可单独上云。
+
+## Stanford CS329P 实用机器学习
+
+2021 年秋季课用来练表格建模的工程流程。第 8 天处理数据和特征，第 9 天做基线、切分验证和误差分析。两天合用一份《动手学深度学习》Ames 房价表，使用本地 VS Code 和现有 Python CPU 环境。课程原作业也提供 Notebook 与数据，可作延伸。
+
+| 用途 | 阅读与资料 |
+| --- | --- |
+| 工作流程与数据 | [CS329P 课表](https://c.d2l.ai/stanford-cs329p/) · [工作流程 PDF](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_1_2.pdf) · [清洗 PDF](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_3_1.pdf) · [数据转换 PDF](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_3_2.pdf) · [EDA 网页 Notebook](https://c.d2l.ai/stanford-cs329p/_static/notebooks/cs329p_notebook_eda.slides.html) |
+| 模型、评估与验证 | [评估 PDF](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_6_1.pdf) · [验证 PDF](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_6_3.pdf) · [scikit-learn 流水线示例](https://scikit-learn.org/stable/auto_examples/compose/plot_column_transformer_mixed_types.html) |
+| 工程练习数据 | [Ames 房价训练 CSV](https://d2l-data.s3-accelerate.amazonaws.com/kaggle_house_pred_train.csv) · [中文数据与预处理说明](https://zh.d2l.ai/chapter_multilayer-perceptrons/kaggle-house-price.html) · [CS329P 原作业页](https://c.d2l.ai/stanford-cs329p/assignments.html) |
+| 按需选看中文录像 | [李沐 · 特征工程](https://www.bilibili.com/video/BV1t44y1x7Hw/) · [李沐 · 模型验证](https://www.bilibili.com/video/BV1Dh411x7hZ/) |
+
+在本地已有的 `Course Python 3.12 (CPU)` 内启用 pandas 和 scikit-learn。练习用固定切分比较中位数基线和 Ridge，MAE 以美元计。完成一次可复现的验证和误差复盘即可进入计算机视觉阶段。
 
 ## 华盛顿大学传统计算机视觉
 

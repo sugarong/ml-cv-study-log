@@ -1,4 +1,4 @@
-# Day 09 · 卷积核与边界处理
+# Day 09 · 机器学习工程 · 建模与验证
 
 [← Day 08](day-08.md) · [排期首页](../README.md) · [Day 10 →](day-10.md)
 
@@ -6,25 +6,15 @@
 
 ## 今天的打卡清单
 
-- [ ] **精读｜60 分钟**　读[华盛顿大学第 4 讲课件](https://pjreddie.com/courses/computer-vision/)的离散滤波、平滑和卷积，对照 [HW1](https://github.com/pjreddie/vision-hw1)。找一处边缘像素，标出卷积核要访问哪些坐标。
-- [ ] **推导｜30 分钟**　合上资料，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
-- [ ] **手敲｜135 分钟**　写归一化盒式滤波核和一次二维滑窗乘加，沿用作业对边界和通道的规定。开始前说明核有没有翻转。
-- [ ] **验收｜30 分钟**　用带单个非零像素的小图和一个非对称核检查方向。再用常量图检查平滑的边界行为。如果和 OpenCV 不一致，先核对 kernel 方向与 border mode。
-- [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-09.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **convolution, kernel, padding, correlation**。
+- [ ] **精读｜60 分钟**　读 [CS329P 模型验证课件](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_6_3.pdf)的留出评估和时间切分，对照 [scikit-learn 流水线示例](https://scikit-learn.org/stable/auto_examples/compose/plot_column_transformer_mixed_types.html)，跟清楚预处理与模型何时拟合。
+- [ ] **推导与准备｜30 分钟**　沿用昨天的切分，预先定 MAE 与误差切片方式。记下验证集负责比较方案，最后的测试集负责一次独立验收。
+- [ ] **手敲｜135 分钟**　在 CPU 上用 `DummyRegressor(strategy="median")` 做基线，再用 `ColumnTransformer` + `Pipeline` 串起数值填补与缩放、类别填补与独热编码、Ridge。所有变换只在训练集上拟合。用验证集比较基线和 Ridge，选定后再在测试集记录一次结果。
+- [ ] **验收｜30 分钟**　在同一张表记下两个模型的验证 MAE、所选模型的测试 MAE，并挑一个样本充足的房屋类型看误差。用验证集里的新类别或缺失值检查流水线。固定数据与随机种子，确认重跑可重复。
+- [ ] **复盘｜15 分钟**　写一段数据、基线、结果和一个上线后应监测的问题。用一句话解释真实业务预测未来成交价时为什么应按时间切分。可选看李沐中文版[模型验证](https://www.bilibili.com/video/BV1Dh411x7hZ/)。
 
-## 实验材料
-
-[HW1 卷积与滤波](https://github.com/pjreddie/vision-hw1) · [第 4 讲英文](https://www.youtube.com/watch?v=5xdbJ7z4Nrc)
-
-之前已布置的本地工作区中，以下路径从 `courses/` 起算。
-
-- `uw-cse455/hw1/src/filter_image.c`
-
-如需同步自己的练习，可以放到 `practice/day-09/filter-check.md`，并在[当天笔记](../notes/day-09.md)填上链接。请在自己的工作副本里动手。
+可把自己的实现存到 `practice/day-09/house_price_baseline.ipynb`。[当天笔记](../notes/day-09.md)里可以放实现链接和结果。
 
 ## 收尾
 
-- [ ] 在[当天笔记](../notes/day-09.md)写复盘，可以和自己的代码一起提交。
-- [ ] 在首页更新当天状态。有遗漏的内容留给机动时间。
-
-**加练。** 有时间再写 Gaussian 核或比较不同核大小的输出。
+- [ ] 保存[当天笔记](../notes/day-09.md)。
+- [ ] 在[排期首页](../README.md)更新当天状态。

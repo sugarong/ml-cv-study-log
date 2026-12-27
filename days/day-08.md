@@ -1,4 +1,4 @@
-# Day 08 · 最近邻与双线性插值
+# Day 08 · 机器学习工程 · 数据与特征
 
 [← Day 07](day-07.md) · [排期首页](../README.md) · [Day 09 →](day-09.md)
 
@@ -6,25 +6,15 @@
 
 ## 今天的打卡清单
 
-- [ ] **精读｜60 分钟**　读[华盛顿大学第 3–4 讲课件](https://pjreddie.com/courses/computer-vision/)的坐标映射与缩放，随后看 [HW1](https://github.com/pjreddie/vision-hw1)的插值要求。选四个像素，先预测中心位置的值。
-- [ ] **推导｜30 分钟**　合上资料，用自己的话写出输入、输出和关键公式。提前列出一个边界情况。
-- [ ] **手敲｜135 分钟**　先写最近邻采样，再写一个双线性采样点。用同一套像素中心坐标约定，从输出位置映射回输入。
-- [ ] **验收｜30 分钟**　2×2 图像 A=[[0,10],[20,30]]。先验原有像素位置，然后手算中心点 (0.5,0.5) 的双线性插值 15。最后查右下边界。
-- [ ] **复盘｜15 分钟**　在[当天笔记](../notes/day-08.md)留下三行理解、一条测试、一个卡点。用英文复述 2–3 分钟，可用 **nearest neighbor, bilinear interpolation, pixel center**。
+- [ ] **精读｜60 分钟**　选读 [CS329P 工作流程](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_1_2.pdf#page=5)、[数据清洗课件](https://c.d2l.ai/stanford-cs329p/_static/pdfs/cs329p_slides_3_1.pdf)和[EDA 网页示例](https://c.d2l.ai/stanford-cs329p/_static/notebooks/cs329p_notebook_eda.slides.html)。只追踪原始字段、缺失与异常、可用于预测的特征。
+- [ ] **推导与准备｜30 分钟**　用一句话写清任务：在成交前，根据当时可用的房屋信息预测成交价。画出从原始 CSV 到训练、验证和测试集的流程，标记清洗规则与模型各在哪一段拟合。
+- [ ] **手敲｜135 分钟**　读入 [Ames 房价训练表](https://d2l-data.s3-accelerate.amazonaws.com/kaggle_house_pred_train.csv)，核对行数、列名与唯一 `Id`。用固定随机种子划出 60/20/20 的训练、验证和测试。只在训练集查看 `SalePrice` 分布、特征类型与缺失比例。保留 `Id` 供核验，模型输入排除 `Id` 和 `SalePrice`。选几列数值与类别特征，写一份字段清单。
+- [ ] **验收｜30 分钟**　记录三份数据的样本数并核对 `Id` 无交集。写下一列缺失值的处理设想和一个会泄漏的信息。后续基于数据估计的填补、缩放和编码交给 Day 09 的训练流水线。
+- [ ] **复盘｜15 分钟**　交付一份数据检查记录和可重现的切分。可选看李沐中文版[特征工程](https://www.bilibili.com/video/BV1t44y1x7Hw/)。
 
-## 实验材料
-
-[HW1 缩放与滤波](https://github.com/pjreddie/vision-hw1) · [第 4 讲英文](https://www.youtube.com/watch?v=5xdbJ7z4Nrc)
-
-之前已布置的本地工作区中，以下路径从 `courses/` 起算。
-
-- `uw-cse455/hw1/src/resize_image.c`
-
-如需同步自己的练习，可以放到 `practice/day-08/resize-check.md`，并在[当天笔记](../notes/day-08.md)填上链接。请在自己的工作副本里动手。
+可把自己的实现存到 `practice/day-08/data_audit.ipynb`。[当天笔记](../notes/day-08.md)里可以放实现链接和结果。
 
 ## 收尾
 
-- [ ] 在[当天笔记](../notes/day-08.md)写复盘，可以和自己的代码一起提交。
-- [ ] 在首页更新当天状态。有遗漏的内容留给机动时间。
-
-**加练。** 把两个采样函数接到完整图像缩放循环，并存同一局部的对照图。
+- [ ] 保存[当天笔记](../notes/day-08.md)。
+- [ ] 在[排期首页](../README.md)更新当天状态。
