@@ -1,22 +1,13 @@
-# 机器学习工程 · 数据与特征
+# Ames 房价实验 A · 数据质量与特征
 
-[主题总表](../README.md) · [实验笔记](../notes/day-08.md)
+[打开实验 Notebook](../practice/ames-housing.ipynb) · [下载 Ames CSV](https://d2l-data.s3-accelerate.amazonaws.com/kaggle_house_pred_train.csv) · [本章问答](../notes/day-08.md)
 
-[房价练习 Notebook](../practice/ames-housing.ipynb) · [课程与讲义](../RESOURCES.md#李沐主线与房价实验)
+**本地 CPU。** 本地阅读资料的 `02-工程` 已有 Notebook 和 CSV。打开后选 **Course Python 3.12 (CPU)**。
 
-[房价练习 Notebook](../practice/ames-housing.ipynb) · [课程与讲义](../RESOURCES.md#李沐主线与房价实验)
+看完 2.1–2.4，独立做一个判断：**成交之前预测售价，哪些特征在那个时点真的能拿到？**
 
-## 动手与验收
+1. 跑准备单元，得到固定的训练、验证、测试集。用训练集检查房型或街区样本数、`LotFrontage` 的缺失和 `GarageType` 的缺失含义。
+2. 写下要保留的数值列与类别列。用 `SalePrice / GrLivArea` 看单位面积成交价即可。这个比值含待预测的成交价，在特征清单里明确排除它。
+3. 留一张小表，列出字段、是否可用、处理决定。检查样本数为 876 / 292 / 292，三份 `Id` 两两无交集。
 
-- [ ] **看中文视频**　看李沐中文版 [2.1 探索性数据分析](https://www.bilibili.com/video/BV1Xh411p7M9/)、[2.2 数据清理](https://www.bilibili.com/video/BV1kQ4y1Q7mx/)或 [2.4 特征工程](https://www.bilibili.com/video/BV1t44y1x7Hw/)。结合房价字段看数据类型、缺失值和可用于预测的特征。
-- [ ] **推导与准备**　用一句话写清任务：在成交前，根据当时可用的房屋信息预测成交价。画出从原始 CSV 到训练、验证和测试集的流程，标记清洗规则与模型各在哪一段拟合。
-- [ ] **手敲**　读入 [Ames 房价训练表](https://d2l-data.s3-accelerate.amazonaws.com/kaggle_house_pred_train.csv)，核对行数、列名与唯一 `Id`。用固定随机种子划出 60/20/20 的训练、验证和测试。只在训练集查看 `SalePrice` 分布、特征类型与缺失比例。保留 `Id` 供核验，模型输入排除 `Id` 和 `SalePrice`。选几列数值与类别特征，写一份字段清单。
-- [ ] **验收**　记录三份数据的样本数并核对 `Id` 无交集。写下一列缺失值的处理设想和一个会泄漏的信息。后续基于数据估计的填补、缩放和编码交给[建模与验证](day-09.md)的训练流水线。
-- [ ] **复盘**　保存数据检查记录和可重现的切分，记下一个会改变模型输入的数据清理决定。
-
-可把自己的实现存到 `practice/day-08/data_audit.ipynb`。[实验笔记](../notes/day-08.md)里可以放实现链接和结果。
-
-## 收尾
-
-- [ ] 保存[实验笔记](../notes/day-08.md)。
-- [ ] 在[主题总表](../README.md)更新本主题状态。
+数据部分做到这里。看完模型评估与验证后，回到同一个 Notebook 做 [B · 用验证集比较基线和特征](day-09.md)。

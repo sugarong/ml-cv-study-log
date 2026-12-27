@@ -4,9 +4,9 @@
 
 ## 网页上直接写
 
-1. 在首页选一个主题，打开实验。可以用文件右上角的铅笔按钮 **Edit this file** 编辑 Markdown。
-2. 把做完的项从 `- [ ]` 改成 `- [x]`。在主题对应的笔记里留下理解、实验结果与待查问题。自己的文档也可以直接链接到首页。网页的 **Preview** 可检查排版。
-3. 点 **Commit changes**，用实验主题或结果写提交说明，比如 `记录线性回归的梯度验算`。也可以回到首页更新主题状态。
+1. 从首页或作业页打开笔记。用文件右上角的铅笔按钮 **Edit this file** 编辑 Markdown。
+2. 用自己的话记下当时的问题、查到的解答和现在的理解。做了实验，可以附结果和代码链接。
+3. 点 **Commit changes**，用问题或结果写提交说明，例如 `记录线性回归的梯度验算`。
 
 GitHub 支持 Markdown、公式、代码块和相对链接。 [GitHub Markdown 指南](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) · [编辑文件说明](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)
 
