@@ -4,6 +4,8 @@
 
 **从这里开始**　[作业一 · 任务和代码](assignment1/README.md)　[第一题 · knn.ipynb][knn]　[距离函数 · k_nearest_neighbor.py](assignment1/cs231n/classifiers/k_nearest_neighbor.py)
 
+[学习问答 · 数据标注与学习方式](notes/数据标注与学习方式.md)
+
 | 视频 | 资料 | 学完做什么 |
 | --- | --- | --- |
 | [01 导论][v1] | [稿][t1] · [上][s1a] [下][s1b] | 无独立题。先看 [CIFAR-10 样图][knn]，挑两张容易混淆的图。 |
