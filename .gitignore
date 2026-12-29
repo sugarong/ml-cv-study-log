@@ -1,25 +1,13 @@
+# 本机环境与 VS Code 设置
 .venv/
-venv/
-__pycache__/
-.ipynb_checkpoints/
 .env
 .env.*
-/data/
-/datasets/
-/checkpoints/
-/courses/
-*.exe
-*.dll
-*.so
-*.pyd
-*.pt
-*.pth
-*.ckpt
-*.onnx
-/.vscode/
+.vscode/
 *.code-workspace
-/讲义/
-/labs/ml/Ames-房价训练数据.csv
-/labs/ml/CS329P-HW1.ipynb
-/labs/uw-cse455/
-/labs/cs231n/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# 本地保存课程包、个人解答、数据与权重。同步各套作业的学习指南。
+/assignment[123]/*
+!/assignment[123]/README.md
