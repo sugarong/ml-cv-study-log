@@ -4,7 +4,7 @@
 
 **从这里开始**　[作业一 · 任务和代码](assignment1/README.md)　[第一题 · knn.ipynb][knn]　[距离函数 · k_nearest_neighbor.py](assignment1/cs231n/classifiers/k_nearest_neighbor.py)
 
-[学习问答 · 数据标注与学习方式](notes/数据标注与学习方式.md)
+**学习问答**　[数据工程](notes/数据工程.md)　[数据标注与学习方式](notes/数据标注与学习方式.md)
 
 | 视频 | 资料 | 学完做什么 |
 | --- | --- | --- |
