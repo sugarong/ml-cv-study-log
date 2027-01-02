@@ -1,6 +1,6 @@
 # CS231n · 深度学习与计算机视觉
 
-点讲名看 2025 年 B 站录像，点题号看本地任务、代码和自测方法。按讲次往下学，遇到具体问题再补公式。
+点讲名看 2025 年 B 站中文配音重制版，点题号看本地任务、代码和自测方法。按讲次往下学，遇到具体问题再补公式。
 
 **从这里开始**　[作业一 · 任务和代码](assignment1/README.md)　[第一题 · knn.ipynb][knn]　[距离函数 · k_nearest_neighbor.py](assignment1/cs231n/classifiers/k_nearest_neighbor.py)
 
@@ -46,57 +46,57 @@
 [14]: assignment1/README.md#q4
 [15]: assignment1/README.md#q5
 
-[v1]: https://www.bilibili.com/video/BV1W28c6REZh/?p=1
+[v1]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=1
 [t1]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P01_%E7%AC%AC1%E8%AE%B2%EF%BC%9A%E8%AF%BE%E7%A8%8B%E5%AF%BC%E8%AE%BA_clean.txt
 [s1a]: https://cs231n.stanford.edu/slides/2026/lecture_1_part_1.pdf
 [s1b]: https://cs231n.stanford.edu/slides/2026/lecture_1_part_2.pdf
-[v2]: https://www.bilibili.com/video/BV1W28c6REZh/?p=2
+[v2]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=2
 [t2]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P02_%E7%AC%AC2%E8%AE%B2%EF%BC%9A%E5%9B%BE%E5%83%8F%E5%88%86%E7%B1%BB%E4%B8%8E%E7%BA%BF%E6%80%A7%E5%88%86%E7%B1%BB%E5%99%A8_clean.txt
 [s2]: https://cs231n.stanford.edu/slides/2026/lecture_2.pdf
-[v3]: https://www.bilibili.com/video/BV1W28c6REZh/?p=3
+[v3]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=3
 [t3]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P03_%E7%AC%AC3%E8%AE%B2%EF%BC%9A%E6%AD%A3%E5%88%99%E5%8C%96%E4%B8%8E%E4%BC%98%E5%8C%96_clean.txt
 [s3]: https://cs231n.stanford.edu/slides/2026/lecture_3.pdf
-[v4]: https://www.bilibili.com/video/BV1W28c6REZh/?p=4
+[v4]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=4
 [t4]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P04_%E7%AC%AC4%E8%AE%B2%EF%BC%9A%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E4%B8%8E%E5%8F%8D%E5%90%91%E4%BC%A0%E6%92%AD_clean.txt
 [s4]: https://cs231n.stanford.edu/slides/2026/lecture_4.pdf
-[v5]: https://www.bilibili.com/video/BV1W28c6REZh/?p=5
+[v5]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=5
 [t5]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P05_%E7%AC%AC5%E8%AE%B2%EF%BC%9A%E5%8D%B7%E7%A7%AF%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E5%9B%BE%E5%83%8F%E5%88%86%E7%B1%BB_clean.txt
 [s5]: https://cs231n.stanford.edu/slides/2026/lecture_5.pdf
-[v6]: https://www.bilibili.com/video/BV1W28c6REZh/?p=6
+[v6]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=6
 [t6]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P06_%E7%AC%AC6%E8%AE%B2%EF%BC%9ACNN%20%E7%BB%8F%E5%85%B8%E6%9E%B6%E6%9E%84_clean.txt
 [s6]: https://cs231n.stanford.edu/slides/2026/lecture_6.pdf
-[v7]: https://www.bilibili.com/video/BV1W28c6REZh/?p=7
+[v7]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=7
 [t7]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P07_%E7%AC%AC7%E8%AE%B2%EF%BC%9A%E5%BE%AA%E7%8E%AF%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%20RNN_clean.txt
 [s7]: https://cs231n.stanford.edu/slides/2026/lecture_7.pdf
-[v8]: https://www.bilibili.com/video/BV1W28c6REZh/?p=8
+[v8]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=8
 [t8]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P08_%E7%AC%AC8%E8%AE%B2%EF%BC%9A%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%9C%BA%E5%88%B6%E4%B8%8E%20Transformer_clean.txt
 [s8]: https://cs231n.stanford.edu/slides/2026/lecture_8.pdf
-[v9]: https://www.bilibili.com/video/BV1W28c6REZh/?p=9
+[v9]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=9
 [t9]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P09_%E7%AC%AC9%E8%AE%B2%EF%BC%9A%E7%9B%AE%E6%A0%87%E6%A3%80%E6%B5%8B%E3%80%81%E5%9B%BE%E5%83%8F%E5%88%86%E5%89%B2%E4%B8%8E%E5%8F%AF%E8%A7%86%E5%8C%96_clean.txt
 [s9]: https://cs231n.stanford.edu/slides/2026/lecture_9.pdf
-[v10]: https://www.bilibili.com/video/BV1W28c6REZh/?p=10
+[v10]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=10
 [t10]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P10_%E7%AC%AC10%E8%AE%B2%EF%BC%9A%E8%A7%86%E9%A2%91%E7%90%86%E8%A7%A3_clean.txt
 [s10]: https://cs231n.stanford.edu/slides/2026/lecture_10.pdf
-[v11]: https://www.bilibili.com/video/BV1W28c6REZh/?p=11
+[v11]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=11
 [t11]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P11_%E7%AC%AC11%E8%AE%B2%EF%BC%9A%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%AD%E7%BB%83_clean.txt
 [s11]: https://cs231n.stanford.edu/slides/2026/lecture_11.pdf
-[v12]: https://www.bilibili.com/video/BV1W28c6REZh/?p=12
+[v12]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=12
 [t12]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P12_%E7%AC%AC12%E8%AE%B2%EF%BC%9A%E8%87%AA%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0_clean.txt
 [s12]: https://cs231n.stanford.edu/slides/2026/lecture_12.pdf
-[v13]: https://www.bilibili.com/video/BV1W28c6REZh/?p=13
+[v13]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=13
 [t13]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P13_%E7%AC%AC13%E8%AE%B2%EF%BC%9A%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B%EF%BC%88%E4%B8%8A%EF%BC%89_clean.txt
 [s13]: https://cs231n.stanford.edu/slides/2026/lecture_13.pdf
-[v14]: https://www.bilibili.com/video/BV1W28c6REZh/?p=14
+[v14]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=14
 [t14]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P14_%E7%AC%AC14%E8%AE%B2%EF%BC%9A%E7%94%9F%E6%88%90%E6%A8%A1%E5%9E%8B%EF%BC%88%E4%B8%8B%EF%BC%89_clean.txt
 [s14]: https://cs231n.stanford.edu/slides/2026/lecture_14.pdf
-[v15]: https://www.bilibili.com/video/BV1W28c6REZh/?p=15
+[v15]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=15
 [t15]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P15_%E7%AC%AC15%E8%AE%B2%EF%BC%9A%E4%B8%89%E7%BB%B4%E8%A7%86%E8%A7%89_clean.txt
 [s15]: https://cs231n.stanford.edu/slides/2026/lecture_15.pdf
-[v16]: https://www.bilibili.com/video/BV1W28c6REZh/?p=16
+[v16]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=16
 [t16]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P16_%E7%AC%AC16%E8%AE%B2%EF%BC%9A%E8%A7%86%E8%A7%89%E4%B8%8E%E8%AF%AD%E8%A8%80_clean.txt
 [s16]: https://cs231n.stanford.edu/slides/2026/lecture_16.pdf
-[v17]: https://www.bilibili.com/video/BV1W28c6REZh/?p=17
+[v17]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=17
 [t17]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P17_%E7%AC%AC17%E8%AE%B2%EF%BC%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0_clean.txt
 [s17]: https://cs231n.stanford.edu/slides/2025/lecture_17.pdf
-[v18]: https://www.bilibili.com/video/BV1W28c6REZh/?p=18
+[v18]: https://www.bilibili.com/video/BV1W1Jc6FErS/?p=18
 [t18]: https://github.com/LINJIANG12/video2book-courses/blob/af6976a410c40766657a4b76685840a8dd295ab9/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/Stanford-CS231N-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/subtitles/P18_%E7%AC%AC18%E8%AE%B2%EF%BC%9A%E4%BB%A5%E4%BA%BA%E4%B8%BA%E6%9C%AC%E7%9A%84%20AI_clean.txt
